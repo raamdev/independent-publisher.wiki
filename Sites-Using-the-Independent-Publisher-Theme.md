@@ -1,5 +1,7 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
+---
+
 http://www.sergioschuler.com/
 
 http://vivekr.net/
@@ -75,3 +77,7 @@ http://blog.cindypotvin.com/
 http://www.changeguru.org/
 
 http://expertenough.com
+
+---
+
+If you find a site running Independent Publisher that isn't on this list, or if one of these sites is no longer using the Independent Publisher theme, please [open an issue](https://github.com/raamdev/independent-publisher/issues/new) so that I can update this list.
