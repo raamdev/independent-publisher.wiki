@@ -66,7 +66,7 @@ http://www.enforcingthecode.com/
 
 http://houseandgardenprojects.com
 
-http://www.bijankafi.de/?page_id=12
+http://www.bijankafi.de/
 
 http://www.bhatnaturally.com/
 
