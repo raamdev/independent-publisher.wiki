@@ -83,6 +83,7 @@ http://john.do
 
 http://containedmultitudes.com/
 
+http://www.pan-apps.com
 ---
 
 If you find a site running Independent Publisher that isn't on this list, or if one of these sites is no longer using the Independent Publisher theme, please add it to this list.
