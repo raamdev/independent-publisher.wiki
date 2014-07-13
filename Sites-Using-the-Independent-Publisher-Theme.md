@@ -1,9 +1,9 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
-http://www.francoispilet.net
+http://www.francoispilet.net/
 
-http://raamdev.com
+http://raamdev.com/
 
 http://www.sergioschuler.com/
 
