@@ -97,6 +97,8 @@ http://www.descubraomundo.com/blog/
 
 http://www.abinashmohanty.com/
 
+http://www.jaeyoon.com/
+
 ---
 
 If you find a site running Independent Publisher that isn't on this list, or if one of these sites is no longer using the Independent Publisher theme, please add it to this list.
