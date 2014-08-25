@@ -5,6 +5,8 @@ http://www.searchwilderness.com/
 
 http://www.francoispilet.net/
 
+http://shawnwhite.us
+
 http://raamdev.com/
 
 http://www.sergioschuler.com/
