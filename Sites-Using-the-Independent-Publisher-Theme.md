@@ -1,6 +1,8 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
+http://xdpr.adeally.com
+
 http://www.searchwilderness.com/
 
 http://www.francoispilet.net/
