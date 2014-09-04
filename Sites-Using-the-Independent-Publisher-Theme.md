@@ -116,6 +116,7 @@ http://talhaokur.net/
 http://hrzafer.com/
 
 http://www.cloudbacko.com/blog/
+
 ---
 
 If you find a site running Independent Publisher that isn't on this list, or if one of these sites is no longer using the Independent Publisher theme, please add it to this list.
