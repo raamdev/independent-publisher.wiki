@@ -10,8 +10,6 @@ http://blog.iksa.in/
 
 http://xdpr.adeally.com
 
-http://www.searchwilderness.com/
-
 http://www.francoispilet.net/
 
 http://shawnwhite.us
@@ -127,6 +125,8 @@ http://www.cloudbacko.com/blog/
 http://ekajogja.com/
 
 http://getstender.com/
+
+http://tranvietcuong.com/
 
 ---
 
