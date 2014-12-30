@@ -2,6 +2,8 @@ Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
 
+http://danl.im/
+
 http://www.startupo2.com/
 
 http://johnny.chadda.se/
