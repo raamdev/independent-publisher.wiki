@@ -2,6 +2,8 @@ Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
 
+http://ricardomartins.com.br
+
 http://pcho.net/
 
 http://danl.im/
