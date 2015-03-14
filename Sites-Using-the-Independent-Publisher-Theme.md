@@ -1,6 +1,8 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
+http://abidomar.net/
+
 http://www.utpal.me
 
 http://www.scrumzen.com
