@@ -5,7 +5,7 @@ http://ratchet.cc
 
 http://eduperez.net
 
-http://abidomar.net/
+http://abidomar.net/ <-- No longer using theme
 
 http://www.utpal.me
 
@@ -21,7 +21,7 @@ http://pcho.net/
 
 http://danl.im/
 
-http://www.startupo2.com/
+http://www.startupo2.com/ <--- no longer using theme
 
 http://johnny.chadda.se/
 
