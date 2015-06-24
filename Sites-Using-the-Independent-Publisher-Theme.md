@@ -41,7 +41,7 @@ http://enwil.com/
 
 http://code.juan.me/
 
-http://dzoba.com/
+http://dzoba.com/ <-- No longer using theme
 
 http://www.longren.org/
 
