@@ -85,13 +85,13 @@ http://expertenough.com/
 
 http://www.pan-apps.com
 
-Http://tante.cc/
+http://tante.cc/
 
-http://oscarnogueira.com/
+http://oscarnogueira.com/ <-- No longer using theme
 
-http://www.abinashmohanty.com/
+http://www.abinashmohanty.com/ <-- No website (hosting says Account Suspended)
 
-http://www.jaeyoon.com/
+http://www.jaeyoon.com/ <-- No longer using theme
 
 http://www.acuriousmix.com/
 
