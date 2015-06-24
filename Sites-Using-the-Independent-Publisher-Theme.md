@@ -71,7 +71,7 @@ http://sktbrd.net
 
 http://www.artofethics.com/ <-- domain expired
 
-http://william-lien.com/
+http://william-lien.com/ <-- unreachable
 
 http://www.bijankafi.de/
 
@@ -79,7 +79,7 @@ http://www.jppereira.com/
 
 http://blog.cindypotvin.com/
 
-http://www.changeguru.org/
+http://www.changeguru.org/ <-- domain expired
 
 http://expertenough.com/
 
