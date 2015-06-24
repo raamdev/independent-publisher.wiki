@@ -55,7 +55,7 @@ http://www.subbu.org/
 
 http://venturegeeks.com/blog/
 
-http://blog.grozery.com/
+http://blog.grozery.com/ <-- no website, server issues
 
 http://www.juliahughan.com/
 
@@ -69,7 +69,7 @@ http://robertlewis.com/
 
 http://sktbrd.net
 
-http://www.artofethics.com/
+http://www.artofethics.com/ <-- domain expired
 
 http://william-lien.com/
 
