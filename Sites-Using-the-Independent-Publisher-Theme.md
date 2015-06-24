@@ -49,7 +49,7 @@ http://www.startupclarity.com/blog/
 
 http://www.paulcutler.org/blog/
 
-http://joshkerr.com/
+http://joshkerr.com/ <-- No longer using theme (and WordPress)
 
 http://www.subbu.org/
 
