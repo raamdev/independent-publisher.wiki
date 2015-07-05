@@ -57,6 +57,8 @@ http://joshkerr.com/ <-- No longer using theme (and WordPress)
 
 http://www.subbu.org/
 
+http://searchwilderness.com/
+
 http://venturegeeks.com/blog/
 
 http://blog.grozery.com/ <-- no website, server issues
