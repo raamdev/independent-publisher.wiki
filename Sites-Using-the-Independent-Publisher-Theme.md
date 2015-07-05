@@ -39,6 +39,10 @@ http://vivekr.net/
 
 http://enwil.com/
 
+http://luizcentenaro.com/
+
+http://ecommercecosmos.com/
+
 http://code.juan.me/
 
 http://dzoba.com/ <-- No longer using theme
