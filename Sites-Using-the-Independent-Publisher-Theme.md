@@ -1,6 +1,8 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
+https://alpharohit.wordpress.com/
+
 http://danielbarber.fi
 
 http://akrv.xyz
