@@ -1,6 +1,9 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
+
+http://blog.descubraomundo.com/
+
 https://alpharohit.wordpress.com/
 
 http://danielbarber.fi
