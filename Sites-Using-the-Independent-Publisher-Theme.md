@@ -20,10 +20,6 @@ http://www.utpal.me
 
 http://www.scrumzen.com
 
-http://www.pmcraft.com
-
-http://www.selfhelpzen.com
-
 http://ricardomartins.com.br
 
 http://pcho.net/
