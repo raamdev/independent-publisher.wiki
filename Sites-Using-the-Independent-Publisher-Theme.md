@@ -34,7 +34,7 @@ http://xdpr.adeally.com
 
 http://www.francoispilet.net/
 
-http://shawnwhite.us
+http://shawnwhite.us <-- No longer using theme
 
 http://raamdev.com/
 
