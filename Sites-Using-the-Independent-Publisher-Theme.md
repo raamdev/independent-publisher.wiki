@@ -128,7 +128,7 @@ http://fabiolalli.com
 
 http://koolinus.net
 
-http://maurizio.mavida.com/
+http://maurizio.mavida.com <-- No longer using theme
 
 http://johnpeltier.com/blog
 
