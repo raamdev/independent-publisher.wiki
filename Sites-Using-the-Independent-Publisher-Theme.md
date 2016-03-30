@@ -1,6 +1,7 @@
 Here's a list of sites found to be running the Independent Publisher theme.
 
 ---
+http://sassen.org/
 
 http://blog.descubraomundo.com/
 
