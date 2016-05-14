@@ -1,6 +1,9 @@
-Here's a list of sites found to be running the Independent Publisher theme.
+Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
+
+http://raamdev.com/
+
 http://sassen.org/
 
 http://blog.descubraomundo.com/
@@ -27,7 +30,7 @@ http://pcho.net/
 
 http://danl.im/
 
-http:// www.startupo2.com/ <--- no longer using theme
+http://www .startupo2.com/ <--- no longer using theme
 
 http://johnny.chadda.se/
 
@@ -36,8 +39,6 @@ http://xdpr.adeally.com
 http://www.francoispilet.net/
 
 http:// shawnwhite.us <-- No longer using theme
-
-http://raamdev.com/
 
 http://www.sergioschuler.com/
 
@@ -81,7 +82,7 @@ http://robertlewis.com/
 
 http://sktbrd.net
 
-http:// www.artofethics.com/ <-- domain expired
+http://www .artofethics.com/ <-- domain expired
 
 http:// william-lien.com/ <-- unreachable
 
@@ -91,7 +92,7 @@ http://www.jppereira.com/
 
 http://blog.cindypotvin.com/
 
-http:// www.changeguru.org/ <-- domain expired
+http://www .changeguru.org/ <-- domain expired
 
 http://expertenough.com/
 
@@ -101,7 +102,7 @@ http://tante.cc/
 
 http:// oscarnogueira.com/ <-- No longer using theme
 
-http:// www.abinashmohanty.com/ <-- No website (hosting says Account Suspended)
+http://www .abinashmohanty.com/ <-- No website (hosting says Account Suspended)
 
 http:// www.jaeyoon.com/ <-- No longer using theme
 
@@ -147,11 +148,12 @@ http://prabhanshu.com/
 
 http://www.anshuljohri.com
 
-http:// www.talkingtwigs.com <-- No longer using theme
+http://www .talkingtwigs.com <-- No longer using theme
 
 http://www.jmbaum.io
 
 _(last updated May 14, 2015)_
+
 ---
 
 If you find a site running Independent Publisher that isn't on this list, or if one of these sites is no longer using the Independent Publisher theme, please add it to this list.
