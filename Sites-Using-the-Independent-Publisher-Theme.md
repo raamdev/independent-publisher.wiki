@@ -139,7 +139,7 @@ http://andhikamaheva.com/
 
 http://youneedahealthcoach.com
 
-https://codeguruji.com
+https://codeguruji.com <-- No longer using theme (and WordPress)
 
 http://sixways.thisistap.com
 
