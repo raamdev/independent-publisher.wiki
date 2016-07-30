@@ -152,7 +152,9 @@ http://www .talkingtwigs.com <-- No longer using theme
 
 http://www.jmbaum.io
 
-_(last updated May 14, 2015)_
+https://www.vegard.net/
+
+_(last updated July 30, 2016)_
 
 ---
 
