@@ -154,7 +154,9 @@ http://www.jmbaum.io
 
 https://www.vegard.net/
 
-_(last updated July 30, 2016)_
+http://nitinkhanna.com
+
+_(last updated August 04, 2016)_
 
 ---
 
