@@ -6,15 +6,17 @@ http://raamdev.com/
 
 http://sassen.org/
 
-http://blog.descubraomundo.com/
+http://www.elftronix.com
+
+http://blog. descubraomundo.com/ <-- no longer using theme
 
 https://alpharohit.wordpress.com/
 
 http://danielbarber.fi
 
-http://akrv.xyz
+http:// akrv.xyz <-- no longer using theme
 
-http://ratchet.cc
+http:// ratchet.cc  <-- no longer using theme
 
 http://eduperez.net
 
@@ -24,7 +26,7 @@ http://www.utpal.me
 
 http://www.scrumzen.com
 
-http://ricardomartins.com.br
+http:// ricardomartins.com.br <-- no longer using theme
 
 http://pcho.net/
 
@@ -34,7 +36,7 @@ http://www .startupo2.com/ <--- no longer using theme
 
 http://johnny.chadda.se/
 
-http://xdpr.adeally.com
+http:// xdpr.adeally.com <-- no website
 
 http://www.francoispilet.net/
 
@@ -42,7 +44,7 @@ http:// shawnwhite.us <-- No longer using theme
 
 http://www.sergioschuler.com/
 
-http://vivekr.net/
+http:// vivekr.net/ <-- no longer using theme
 
 http://enwil.com/
 
@@ -70,25 +72,25 @@ http://venturegeeks.com/blog/
 
 http:// blog.grozery.com/ <-- no website, server issues
 
-http://www.juliahughan.com/
+http://www .juliahughan.com/ <-- no working website
 
 http://joeross.me/
 
-http://prasantnaidu.in/
+http:// prasantnaidu.in/ <-- no longer using theme
 
-http://rengga.me/
+http:// rengga.me/ <-- no longer using theme
 
 http://robertlewis.com/
 
-http://sktbrd.net
+http:// sktbrd.net <-- no website
 
 http://www .artofethics.com/ <-- domain expired
 
 http:// william-lien.com/ <-- unreachable
 
-http://www.bijankafi.de/
+http:// www.bijankafi.de/ <-- no longer using theme
 
-http://www.jppereira.com/
+http:// www.jppereira.com/ <!-- no longer using theme
 
 http://blog.cindypotvin.com/
 
@@ -98,13 +100,13 @@ http://expertenough.com/
 
 http://www.pan-apps.com
 
-http://tante.cc/
+http:// tante.cc/ <-- no longer using theme
 
 http:// oscarnogueira.com/ <-- No longer using theme
 
 http://www .abinashmohanty.com/ <-- No website (hosting says Account Suspended)
 
-http:// www.jaeyoon.com/ <-- No longer using theme
+http://www .jaeyoon.com/ <-- No longer using theme
 
 http://www.acuriousmix.com/
 
@@ -112,17 +114,17 @@ http://www.copypanda.com/
 
 http://www.cloudbacko.com/blog/
 
-http://ekajogja.com/
+http:// ekajogja.com/ <-- no longer using theme
 
 http://philamery.com/
 
 http://johnstonianera.com
 
-http://rmorabia.com
+http:// rmorabia.com <-- no longer using theme
 
 http://patrickcoombe.com
 
-http://www.smallsurething.com
+http://www .smallsurething.com <-- no longer using theme
 
 http://rodolfosilva.net
 
@@ -132,13 +134,13 @@ http://koolinus.net
 
 http:// maurizio.mavida.com <-- No longer using theme
 
-http://johnpeltier.com/blog
+http:// johnpeltier.com/blog <-- no longer using theme
 
 http://www.andyeldridge.com/
 
 http://andhikamaheva.com/
 
-http://youneedahealthcoach.com
+http:// youneedahealthcoach.com <-- expired domain
 
 https:// codeguruji.com <-- No longer using theme (and WordPress)
 
@@ -156,7 +158,7 @@ https://www.vegard.net/
 
 http://nitinkhanna.com
 
-_(last updated August 04, 2016)_
+_(last updated August 30, 2016)_
 
 ---
 
