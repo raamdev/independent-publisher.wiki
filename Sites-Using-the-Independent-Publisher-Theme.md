@@ -8,7 +8,7 @@ http://sassen.org/
 
 http://www.elftronix.com
 
-http://blog. descubraomundo.com/ <-- no longer using theme
+http://blog .descubraomundo.com/ <-- no longer using theme
 
 https://alpharohit.wordpress.com/
 
@@ -88,9 +88,9 @@ http://www .artofethics.com/ <-- domain expired
 
 http:// william-lien.com/ <-- unreachable
 
-http:// www.bijankafi.de/ <-- no longer using theme
+http://www .bijankafi.de/ <-- no longer using theme
 
-http:// www.jppereira.com/ <!-- no longer using theme
+http://www .jppereira.com/ <!-- no longer using theme
 
 http://blog.cindypotvin.com/
 
