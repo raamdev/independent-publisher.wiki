@@ -76,6 +76,8 @@ http://www .juliahughan.com/ <-- no working website
 
 http://joeross.me/
 
+http://www.thechinamogul.com
+
 http:// prasantnaidu.in/ <-- no longer using theme
 
 http:// rengga.me/ <-- no longer using theme
