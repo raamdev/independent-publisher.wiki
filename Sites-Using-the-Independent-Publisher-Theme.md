@@ -2,6 +2,8 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
 
+http://itclub.keckist.edu.np
+
 http://raamdev.com/
 
 http://sassen.org/
@@ -160,7 +162,7 @@ https://www.vegard.net/
 
 http://nitinkhanna.com
 
-_(last updated August 30, 2016)_
+_(last updated October 25, 2016)_
 
 ---
 
