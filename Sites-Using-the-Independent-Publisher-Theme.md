@@ -156,7 +156,7 @@ http://www.anshuljohri.com
 
 http://www .talkingtwigs.com <-- No longer using theme
 
-http://www.jmbaum.io <-- No longer using theme
+http://www. jmbaum .io <-- No longer using theme
 
 https://www.vegard.net/
 
