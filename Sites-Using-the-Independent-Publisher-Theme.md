@@ -130,7 +130,7 @@ http://patrickcoombe.com
 
 http://www .smallsurething.com <-- no longer using theme
 
-http://rodolfosilva.net
+http //rodolfosilva.net <-- domain expired
 
 http://fabiolalli.com
 
@@ -164,7 +164,7 @@ http://nitinkhanna.com
 
 http://robsoncristian.com
 
-_(last updated November 10, 2016)_
+_(last updated November 28, 2016)_
 
 ---
 
