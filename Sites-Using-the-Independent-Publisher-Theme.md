@@ -2,7 +2,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
 
-http://itclub.keckist.edu.np
+http://itclub.keckist.edu.np  <-- no longer using theme
 
 http://raamdev.com/
 
