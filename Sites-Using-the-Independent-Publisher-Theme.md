@@ -6,6 +6,8 @@ http://itclub.keckist.edu.np  <-- no longer using theme
 
 http://raamdev.com/
 
+http://www.patrickcoombe.com
+
 http://sassen.org/
 
 http://www.elftronix.com
