@@ -1,6 +1,7 @@
 Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
+http://www.scottmathson.me/
 
 http://itclub.keckist.edu.np  <-- no longer using theme
 
