@@ -1,175 +1,107 @@
 Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
-http://www.scottmathson.me/
+* http://www.scottmathson.me/
 
-http://itclub.keckist.edu.np  <-- no longer using theme
+* http://raamdev.com/
 
-http://raamdev.com/
+* http://searchwilderness.com/
 
-http://searchwilderness.com/
+* http://www.patrickcoombe.com
 
-http://www.patrickcoombe.com
+* http://sassen.org/
 
-http://sassen.org/
+* http://www.elftronix.com
 
-http://www.elftronix.com
+* https://alpharohit.wordpress.com/
 
-http://blog .descubraomundo.com/ <-- no longer using theme
+* http://danielbarber.fi
 
-https://alpharohit.wordpress.com/
+* http://eduperez.net
 
-http://danielbarber.fi
+* http://www.utpal.me
 
-http:// akrv.xyz <-- no longer using theme
+* http://www.scrumzen.com
 
-http:// ratchet.cc  <-- no longer using theme
+* http://pcho.net/
 
-http://eduperez.net
+* http://danl.im/
 
-http:// abidomar.net/ <-- No longer using theme
+* http://johnny.chadda.se/
 
-http://www.utpal.me
+* http://www.francoispilet.net/
 
-http://www.scrumzen.com
+* http://www.sergioschuler.com/
 
-http:// ricardomartins.com.br <-- no longer using theme
+* http://enwil.com/
 
-http://pcho.net/
+* http://luizcentenaro.com/
 
-http://danl.im/
+* http://ecommercecosmos.com/
 
-http://www .startupo2.com/ <--- no longer using theme
+* http://code.juan.me/
 
-http://johnny.chadda.se/
+* http://www.longren.org/
 
-http:// xdpr.adeally.com <-- no website
+* http://www.startupclarity.com/blog/
 
-http://www.francoispilet.net/
+* http://www.paulcutler.org/blog/
 
-http:// shawnwhite.us <-- No longer using theme
+* http://www.subbu.org/
 
-http://www.sergioschuler.com/
+* http://searchwilderness.com/
 
-http:// vivekr.net/ <-- no longer using theme
+* http://venturegeeks.com/blog/
 
-http://enwil.com/
+* http://joeross.me/
 
-http://luizcentenaro.com/
+* http://www.thechinamogul.com
 
-http://ecommercecosmos.com/
+* http://robertlewis.com/
 
-http://code.juan.me/
+* http://blog.cindypotvin.com/
 
-http:// dzoba.com/ <-- No longer using theme
+* http://expertenough.com/
 
-http://www.longren.org/
+* http://www.pan-apps.com
 
-http://www.startupclarity.com/blog/
+* http://www.abinashmohanty.com/ 
 
-http://www.paulcutler.org/blog/
+* http://www.acuriousmix.com/
 
-http:// joshkerr.com/ <-- No longer using theme (and WordPress)
+* http://www.copypanda.com/
 
-http://www.subbu.org/
+* http://www.cloudbacko.com/blog/
 
-http://searchwilderness.com/
+* http://philamery.com/
 
-http://venturegeeks.com/blog/
+* http://johnstonianera.com
 
-http:// blog.grozery.com/ <-- no website, server issues
+* http://patrickcoombe.com
 
-http://www .juliahughan.com/ <-- no working website
+* http://fabiolalli.com
 
-http://joeross.me/
+* http://koolinus.net
 
-http://www.thechinamogul.com
+* http://www.andyeldridge.com/
 
-http:// prasantnaidu.in/ <-- no longer using theme
+* http://andhikamaheva.com/
 
-http:// rengga.me/ <-- no longer using theme
+* http://sixways.thisistap.com
 
-http://robertlewis.com/
+* http://prabhanshu.com/
 
-http:// sktbrd.net <-- no website
+* http://www.anshuljohri.com
 
-http://www .artofethics.com/ <-- domain expired
+* http://www.amongthestones.com
 
-http:// william-lien.com/ <-- unreachable
+* https://www.vegard.net/
 
-http://www .bijankafi.de/ <-- no longer using theme
+* http://nitinkhanna.com
 
-http://www .jppereira.com/ <!-- no longer using theme
+* http://robsoncristian.com
 
-http://blog.cindypotvin.com/
-
-http://www .changeguru.org/ <-- domain expired
-
-http://expertenough.com/
-
-http://www.pan-apps.com
-
-http:// tante.cc/ <-- no longer using theme
-
-http:// oscarnogueira.com/ <-- No longer using theme
-
-http://www.abinashmohanty.com/ 
-
-http://www .jaeyoon.com/ <-- No longer using theme
-
-http://www.acuriousmix.com/
-
-http://www.copypanda.com/
-
-http://www.cloudbacko.com/blog/
-
-http:// ekajogja.com/ <-- no longer using theme
-
-http://philamery.com/
-
-http://johnstonianera.com
-
-http:// rmorabia.com <-- no longer using theme
-
-http://patrickcoombe.com
-
-http://www .smallsurething.com <-- no longer using theme
-
-http //rodolfosilva.net <-- domain expired
-
-http://fabiolalli.com
-
-http://koolinus.net
-
-http:// maurizio.mavida.com <-- No longer using theme
-
-http:// johnpeltier.com/blog <-- no longer using theme
-
-http://www.andyeldridge.com/
-
-http://andhikamaheva.com/
-
-http:// youneedahealthcoach.com <-- expired domain
-
-https:// codeguruji.com <-- No longer using theme (and WordPress)
-
-http://sixways.thisistap.com
-
-http://prabhanshu.com/
-
-http://www.anshuljohri.com
-
-http://www .talkingtwigs.com <-- No longer using theme
-
-http://www.amongthestones.com
-
-https://www.vegard.net/
-
-http://nitinkhanna.com
-
-http://robsoncristian.com
-
-_(last updated November 28, 2016)_
+_(last updated May 4, 2017)_
 
 ---
 
