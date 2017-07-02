@@ -33,6 +33,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://paulcutler.org/blog/
 * http://pcho.net/
 * http://philamery.com/
+* https://pogrommist.ru/
 * http://prabhanshu.com/
 * http://raamdev.com/
 * http://robertlewis.com/
