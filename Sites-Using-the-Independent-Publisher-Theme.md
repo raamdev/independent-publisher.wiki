@@ -45,6 +45,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://sergioschuler.com/
 * http://sixways.thisistap.com
 * http://startupclarity.com/blog/
+* https://stephenpieper.net
 * http://thechinamogul.com
 * https://unquotable.co
 * http://utpal.me
