@@ -9,7 +9,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://andyeldridge.com/
 * http://anshuljohri.com
 * http://blog.cindypotvin.com/
-* http://cloudbacko.com/blog/
 * http://code.juan.me/
 * http://copypanda.com/
 * http://danielbarber.fi
@@ -53,7 +52,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://venturegeeks.com/blog/
 * https://www.olivercurting.dk
 
-_(last updated June 28, 2017)_
+_(last updated August 13, 2017)_
 
 ---
 
