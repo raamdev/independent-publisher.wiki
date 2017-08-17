@@ -50,8 +50,9 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://vegard.net/
 * http://venturegeeks.com/blog/
 * https://www.olivercurting.dk
+* http://www.rimonmostafiz.com
 
-_(last updated August 13, 2017)_
+_(last updated August 17, 2017)_
 
 ---
 
