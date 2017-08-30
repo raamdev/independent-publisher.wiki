@@ -51,8 +51,9 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://venturegeeks.com/blog/
 * https://www.olivercurting.dk
 * http://www.rimonmostafiz.com
+* http://alexoglou.webpages.auth.gr/wordpress/
 
-_(last updated August 17, 2017)_
+_(last updated August 30, 2017)_
 
 ---
 
