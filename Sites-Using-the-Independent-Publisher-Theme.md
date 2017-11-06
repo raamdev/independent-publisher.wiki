@@ -50,7 +50,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://unquotable.co
 * http://utpal.me
 * https://vegard.net/
-* https://www.zappyfox.com/
+* https://www.couponvictor.com/
 * http://venturegeeks.com/blog/
 * https://www.olivercurting.dk
 * http://www.rimonmostafiz.com
