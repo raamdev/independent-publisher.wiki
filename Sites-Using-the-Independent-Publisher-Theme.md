@@ -23,6 +23,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://koolinus.net
 * http://longren.org/
 * http://luizcentenaro.com/
+* http://nder.se/
 * http://nitinkhanna.com
 * http://paulcutler.org/blog/
 * http://pcho.net/
@@ -43,7 +44,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://www.rimonmostafiz.com
 * http://alexoglou.webpages.auth.gr/wordpress/
 
-_(last updated November 18, 2017)_
+_(last updated November 22, 2017)_
 
 ---
 
