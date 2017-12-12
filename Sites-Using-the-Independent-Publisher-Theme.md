@@ -8,7 +8,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://andyeldridge.com/
 * http://anshuljohri.com
 * http://blog.cindypotvin.com/
-* http://copypanda.com/
 * http://danielbarber.fi
 * http://danl.im/
 * http://eduperez.net
@@ -28,6 +27,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://paulcutler.org/blog/
 * http://pcho.net/
 * http://philamery.com/
+* http://phildenman.com/
 * https://pogrommist.ru/
 * http://raamdev.com/
 * http://robertlewis.com/
