@@ -5,6 +5,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://acuriousmix.com/
 * https://alpharohit.wordpress.com/
 * http://amongthestones.com
+* https://www.couponvictor.com/
 * http://andyeldridge.com/
 * http://anshuljohri.com
 * http://blog.cindypotvin.com/
