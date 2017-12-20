@@ -43,7 +43,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://www.olivercurting.dk
 * http://alexoglou.webpages.auth.gr/wordpress/
 
-_(last updated December 12, 2017)_
+_(last updated December 19, 2017)_
 
 ---
 
