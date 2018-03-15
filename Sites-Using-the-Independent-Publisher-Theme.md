@@ -4,6 +4,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://929chapters.com
 * http://abinashmohanty.com/ 
 * http://acuriousmix.com/
+* https://alexander.ninja
 * https://alpharohit.wordpress.com/
 * http://amongthestones.com
 * http://andyeldridge.com/
@@ -24,7 +25,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://koolinus.net
 * http://longren.org/
 * http://luizcentenaro.com/
-* http://nder.se/
 * http://nitinkhanna.com
 * http://paulcutler.org/blog/
 * http://pcho.net/
