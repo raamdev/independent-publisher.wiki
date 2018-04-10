@@ -25,6 +25,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://longren.org/
 * http://luizcentenaro.com/
 * http://nitinkhanna.com
+* https://www.pankajbatra.com/
 * http://paulcutler.org/blog/
 * http://pcho.net/
 * http://philamery.com/
