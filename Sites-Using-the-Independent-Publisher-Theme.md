@@ -42,7 +42,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://vegard.net
 * http://venturegeeks.com/blog/
 
-_(last updated May 15, 2018)_
+_(last updated October 1, 2018)_
 
 ---
 
