@@ -8,7 +8,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://alexander.ninja
 * http://alexoglou.webpages.auth.gr/wordpress/
 * https://alpharohit.wordpress.com
-* http://amongthestones.com
 * http://andyeldridge.com
 * http://anshuljohri.com
 * https://www.aspnetcore.es
@@ -22,6 +21,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://www.ilhamhe.com
 * http://johnny.chadda.se
 * http://johnstonianera.com
+* http://jonbstrong.com
 * http://koolinus.net
 * http://luizcentenaro.com
 * http://nitinkhanna.com
@@ -37,13 +37,12 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://scrumzen.com
 * http://www.sushicode.com
 * http://searchwilderness.com
-* http://startupclarity.com/blog
+* http://startupclarity.com
 * http://thechinamogul.com
 * http://utpal.me
-* https://vegard.net
 * http://venturegeeks.com/blog/
 
-_(last updated October 1, 2018)_
+_(last updated November 4, 2018)_
 
 ---
 
