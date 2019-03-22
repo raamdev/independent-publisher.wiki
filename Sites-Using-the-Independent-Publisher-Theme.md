@@ -29,7 +29,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://www.pankajbatra.com
 * https://paulcareless.blog
 * http://pcho.net
-* http://philamery.com
 * http://phildenman.com
 * https://pogrommist.ru
 * http://raamdev.com
