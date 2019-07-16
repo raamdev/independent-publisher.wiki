@@ -37,7 +37,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://www.sushicode.com
 * http://searchwilderness.com
 * http://startupclarity.com
-* https://stephenpieper.net
 * http://thechinamogul.com
 * http://utpal.me
 * http://venturegeeks.com/blog/
