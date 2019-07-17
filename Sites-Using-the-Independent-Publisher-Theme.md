@@ -1,7 +1,6 @@
 Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
-* http://929chapters.com
 * http://abinashmohanty.com
 * http://acuriousmix.com
 * https://alanmonaghan.com/
