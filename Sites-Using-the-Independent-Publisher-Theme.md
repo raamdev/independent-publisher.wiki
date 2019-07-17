@@ -3,13 +3,10 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 ---
 * http://abinashmohanty.com
 * http://acuriousmix.com
-* https://alanmonaghan.com/
-* https://alexander.ninja
 * http://alexoglou.webpages.auth.gr/wordpress/
 * https://alpharohit.wordpress.com
 * http://andyeldridge.com
 * http://anshuljohri.com
-* https://www.aspnetcore.es
 * http://blog.cindypotvin.com
 * http://danl.im
 * http://eduperez.net
