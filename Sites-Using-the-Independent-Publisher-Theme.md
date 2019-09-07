@@ -36,8 +36,9 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://thechinamogul.com
 * http://utpal.me
 * http://venturegeeks.com/blog/
+* https://adamdurrant.co.uk
 
-_(last updated November 4, 2018)_
+_(last updated September 7, 2019)_
 
 ---
 
