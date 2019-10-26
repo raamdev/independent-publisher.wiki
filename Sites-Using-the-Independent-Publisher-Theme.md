@@ -1,6 +1,7 @@
 Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
+* https://adamdurrant.co.uk
 * http://abinashmohanty.com
 * http://acuriousmix.com
 * http://alexoglou.webpages.auth.gr/wordpress/
@@ -36,9 +37,8 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://thechinamogul.com
 * http://utpal.me
 * http://venturegeeks.com/blog/
-* https://adamdurrant.co.uk
 
-_(last updated September 7, 2019)_
+_(last updated  October 26th, 2019)_
 
 ---
 
