@@ -9,7 +9,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://andyeldridge.com
 * http://anshuljohri.com
 * http://blog.cindypotvin.com
-* http://deborarobertson.com
 * http://danl.im
 * http://eduperez.net
 * http://elftronix.com
