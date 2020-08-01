@@ -37,8 +37,9 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://thechinamogul.com
 * http://utpal.me
 * http://venturegeeks.com/blog/
+* https://services.skrep.in
 
-_(last updated  October 26th, 2019)_
+_(last updated  August 01th, 2020)_
 
 ---
 
