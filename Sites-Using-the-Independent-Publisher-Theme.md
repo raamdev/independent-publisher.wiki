@@ -9,6 +9,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://andyeldridge.com
 * http://anshuljohri.com
 * http://blog.cindypotvin.com
+* https://blog.harshrathod.dev
 * http://danl.im
 * http://eduperez.net
 * http://elftronix.com
@@ -38,7 +39,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://utpal.me
 * http://venturegeeks.com/blog/
 
-_(last updated  August 17th, 2020)_
+_(last updated January 22nd, 2021)_
 
 ---
 
