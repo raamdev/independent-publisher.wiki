@@ -8,7 +8,6 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://andrewdoran.uk
 * http://andyeldridge.com
 * http://anshuljohri.com
-* http://blog.cindypotvin.com
 * https://blog.harshrathod.dev
 * http://danl.im
 * http://eduperez.net
