@@ -1,11 +1,11 @@
 Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
-* https://adamdurrant.co.uk
 * http://abinashmohanty.com
 * http://acuriousmix.com
 * http://alexoglou.webpages.auth.gr/wordpress/
 * https://alpharohit.wordpress.com
+* https://andrewdoran.uk
 * http://andyeldridge.com
 * http://anshuljohri.com
 * http://blog.cindypotvin.com
