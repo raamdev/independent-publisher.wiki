@@ -38,8 +38,9 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://thechinamogul.com
 * http://utpal.me
 * http://venturegeeks.com/blog/
+* https://blog.fivest.one/
 
-_(last updated January 22nd, 2021)_
+_(last updated September 27th, 2022)_
 
 ---
 
