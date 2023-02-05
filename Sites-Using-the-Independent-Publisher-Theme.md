@@ -29,6 +29,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://pcho.net
 * http://phildenman.com
 * https://pogrommist.ru
+* http://pozmu.net
 * http://raamdev.com
 * http://robertlewis.com
 * http://scrumzen.com
@@ -40,7 +41,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://venturegeeks.com/blog/
 * https://blog.fivest.one/
 
-_(last updated September 27th, 2022)_
+_(last updated February 5th, 2023)_
 
 ---
 
