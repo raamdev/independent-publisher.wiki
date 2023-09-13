@@ -7,6 +7,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://alpharohit.wordpress.com
 * https://andrewdoran.uk
 * http://andyeldridge.com
+* https://andysylvester.com/
 * http://anshuljohri.com
 * https://blog.harshrathod.dev
 * http://danl.im
@@ -17,6 +18,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://francoispilet.net
 * https://hollies.cafe
 * https://www.ilhamhe.com
+* https://janvandenberg.blog/
 * http://johnny.chadda.se
 * http://johnstonianera.com
 * http://jonbstrong.com
@@ -41,7 +43,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://venturegeeks.com/blog/
 * https://blog.fivest.one/
 
-_(last updated February 5th, 2023)_
+_(last updated September 13th, 2023)_
 
 ---
 
