@@ -28,7 +28,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://venturegeeks.com/blog/
 * https://blog.fivest.one/
 
-_(last updated September 13th, 2023)_
+_(last updated September 27th, 2023)_
 
 ---
 
