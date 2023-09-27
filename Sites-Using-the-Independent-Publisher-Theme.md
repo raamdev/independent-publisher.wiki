@@ -5,7 +5,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://andrewdoran.uk
 * https://andysylvester.com/
 * http://anshuljohri.com
-
+* https://draumur.blog/
 * http://eduperez.net
 * http://elftronix.com
 * http://enwil.com
@@ -15,6 +15,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://janvandenberg.blog/
 * http://johnstonianera.com
 * http://koolinus.net
+* https://micro.tylerpaulson.com/
 * http://nitinkhanna.com
 * https://www.pankajbatra.com
 * http://pcho.net
@@ -23,6 +24,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://raamdev.com
 * http://scrumzen.com
 * http://searchwilderness.com
+* https://speckund.me/w2/
 * http://venturegeeks.com/blog/
 * https://blog.fivest.one/
 
