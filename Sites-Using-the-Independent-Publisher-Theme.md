@@ -17,7 +17,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://koolinus.net
 * https://micro.tylerpaulson.com/
 * http://nitinkhanna.com
-* https://www.pankajbatra.com
+* https://pankajbatra.com
 * http://pcho.net
 * http://phildenman.com
 * http://pozmu.net
@@ -27,8 +27,9 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://speckund.me/w2/
 * http://venturegeeks.com/blog/
 * https://blog.fivest.one/
+* https://marc.cn/
 
-_(last updated September 27th, 2023)_
+_(last updated October 20th, 2023)_
 
 ---
 
