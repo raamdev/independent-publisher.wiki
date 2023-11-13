@@ -13,11 +13,13 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * http://francoispilet.net
 * https://hollies.cafe
 * https://janvandenberg.blog/
+* https://jessamyn.com/journal/
 * http://johnstonianera.com
 * http://koolinus.net
 * https://micro.tylerpaulson.com/
 * http://nitinkhanna.com
 * https://pankajbatra.com
+* https://www.peterme.com/
 * http://pcho.net
 * http://phildenman.com
 * http://pozmu.net
@@ -29,7 +31,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://blog.fivest.one/
 * https://marc.cn/
 
-_(last updated October 20th, 2023)_
+_(last updated November 13th, 2023)_
 
 ---
 
