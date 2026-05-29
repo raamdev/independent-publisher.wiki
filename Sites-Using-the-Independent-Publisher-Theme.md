@@ -32,7 +32,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 * https://blog.fivest.one/
 * https://marc.cn/
 
-_(last updated November 13th, 2023)_
+_(last updated May 29th, 2026)_
 
 ---
 
