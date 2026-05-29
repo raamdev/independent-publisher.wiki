@@ -2,6 +2,7 @@ Here's a list of sites found to be running the **Independent Publisher** theme.
 
 ---
 * http://acuriousmix.com
+* https://alexsirac.com/
 * https://andrewdoran.uk
 * https://andysylvester.com/
 * http://anshuljohri.com
